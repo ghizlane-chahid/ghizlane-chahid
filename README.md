@@ -33,6 +33,8 @@ Rabat, Morocco · June–July 2026
 
 Three featured collaborative projects in AI, machine learning and data engineering.
 
+[Explore my technical contributions](./CONTRIBUTIONS.md) — selected merged pull requests and individual engineering work.
+
 <table>
 <tr>
 <td width="36%" valign="top"><a href="https://github.com/Aymane-Khoulali/buyerpulse"><img src="https://raw.githubusercontent.com/Aymane-Khoulali/aymane-khoulali.github.io/main/buyerpulse-cover-clean.webp" alt="BuyerPulse — original project thumbnail" width="100%"></a></td>
