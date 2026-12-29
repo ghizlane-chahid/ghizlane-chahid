@@ -31,70 +31,46 @@ Rabat, Morocco · June–July 2026
 
 ## Selected work
 
-Six collaborative engineering projects from 2026, with links to the original repositories and my individual contributions.
+Three featured collaborative projects in AI, machine learning and data engineering.
 
 <table>
 <tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/Aymane-Khoulali/buyerpulse"><img src="https://raw.githubusercontent.com/Aymane-Khoulali/aymane-khoulali.github.io/main/buyerpulse-cover-clean.webp" alt="BuyerPulse — original project thumbnail" width="100%"></a>
-  <h3><a href="https://github.com/Aymane-Khoulali/buyerpulse">BuyerPulse</a></h3>
+<td width="36%" valign="top"><a href="https://github.com/Aymane-Khoulali/buyerpulse"><img src="https://raw.githubusercontent.com/Aymane-Khoulali/aymane-khoulali.github.io/main/buyerpulse-cover-clean.webp" alt="BuyerPulse — original project thumbnail" width="100%"></a></td>
+<td width="64%" valign="top"><h3><a href="https://github.com/Aymane-Khoulali/buyerpulse">BuyerPulse</a></h3>
   <sub><b>Machine learning · Python, pandas, scikit-learn · 2026</b></sub>
   <p>Predicted customer repeat purchases within 60 days. I implemented audited data cleaning, temporal labeling and model evaluation, then analyzed the errors across customer behaviors.</p>
-  <a href="https://github.com/Aymane-Khoulali/buyerpulse">Repository</a> · <a href="https://github.com/Aymane-Khoulali/buyerpulse/pull/9">My contribution</a>
-</td>
-<td width="50%" valign="top">
-  <a href="https://github.com/Aymane-Khoulali/complainsense"><img src="https://raw.githubusercontent.com/Aymane-Khoulali/complainsense/feat/ml-llm-integration/docs/assets/complainsense-thumbnail.png" alt="ComplainSense — original project thumbnail" width="100%"></a>
-  <h3><a href="https://github.com/Aymane-Khoulali/complainsense">ComplainSense</a></h3>
+  <a href="https://github.com/Aymane-Khoulali/buyerpulse">Repository</a> · <a href="https://github.com/Aymane-Khoulali/buyerpulse/pull/9">My contribution</a></td>
+</tr>
+<tr>
+<td width="36%" valign="top"><a href="https://github.com/Aymane-Khoulali/complainsense"><img src="https://raw.githubusercontent.com/Aymane-Khoulali/complainsense/feat/ml-llm-integration/docs/assets/complainsense-thumbnail.png" alt="ComplainSense — original project thumbnail" width="100%"></a></td>
+<td width="64%" valign="top"><h3><a href="https://github.com/Aymane-Khoulali/complainsense">ComplainSense</a></h3>
   <sub><b>Applied AI · Python, Gemini API, NLP · 2026</b></sub>
   <p>An AI-assisted complaint classification and routing system. My work covered Gemini agent orchestration, tool calls, evidence-grounded explanations and deterministic routing.</p>
-  <a href="https://github.com/Aymane-Khoulali/complainsense">Repository</a> · <a href="https://github.com/Aymane-Khoulali/complainsense/pull/1">My contribution</a>
-</td>
+  <a href="https://github.com/Aymane-Khoulali/complainsense">Repository</a> · <a href="https://github.com/Aymane-Khoulali/complainsense/pull/1">My contribution</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/Aymane-Khoulali/chaintrace"><img src="https://raw.githubusercontent.com/Aymane-Khoulali/aymane-khoulali.github.io/main/chaintrace-cover-clean.webp" alt="ChainTrace — original project thumbnail" width="100%"></a>
-  <h3><a href="https://github.com/Aymane-Khoulali/chaintrace">ChainTrace</a></h3>
+<td width="36%" valign="top"><a href="https://github.com/Aymane-Khoulali/chaintrace"><img src="https://raw.githubusercontent.com/Aymane-Khoulali/aymane-khoulali.github.io/main/chaintrace-cover-clean.webp" alt="ChainTrace — original project thumbnail" width="100%"></a></td>
+<td width="64%" valign="top"><h3><a href="https://github.com/Aymane-Khoulali/chaintrace">ChainTrace</a></h3>
   <sub><b>Data engineering · Neo4j, PostgreSQL, Cypher · 2026</b></sub>
   <p>Compared graph and relational approaches to Bitcoin transaction analysis. I explored and validated the Elliptic dataset, prepared graph records and implemented batch ingestion in Neo4j.</p>
-  <a href="https://github.com/Aymane-Khoulali/chaintrace">Repository</a> · <a href="https://github.com/Aymane-Khoulali/chaintrace/pull/12">My contribution</a>
-</td>
-<td width="50%" valign="top">
-  <a href="https://github.com/Aymane-Khoulali/fraudlens"><img src="https://raw.githubusercontent.com/Aymane-Khoulali/aymane-khoulali.github.io/main/fraudlens-clean.webp" alt="FraudLens — original project thumbnail" width="100%"></a>
-  <h3><a href="https://github.com/Aymane-Khoulali/fraudlens">FraudLens</a></h3>
-  <sub><b>Cloud application · React, TypeScript, Azure · 2026</b></sub>
-  <p>A transaction-monitoring application with risk scoring. I built the authenticated frontend, protected navigation and dashboard integration with the Azure Functions API.</p>
-  <a href="https://github.com/Aymane-Khoulali/fraudlens">Repository</a> · <a href="https://github.com/Aymane-Khoulali/fraudlens/pull/4">My contribution</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/Aymane-Khoulali/claimshield"><img src="https://raw.githubusercontent.com/Aymane-Khoulali/aymane-khoulali.github.io/main/claimshield-clean.webp" alt="ClaimShield — original project thumbnail" width="100%"></a>
-  <h3><a href="https://github.com/Aymane-Khoulali/claimshield">ClaimShield</a></h3>
-  <sub><b>Database security · PHP, MySQL, PHPUnit · 2026</b></sub>
-  <p>A secure insurance claims platform. I developed authentication and authorization tests, documented access controls, and expanded security integration coverage.</p>
-  <a href="https://github.com/Aymane-Khoulali/claimshield">Repository</a> · <a href="https://github.com/Aymane-Khoulali/claimshield/pull/23">My contribution</a>
-</td>
-<td width="50%" valign="top">
-  <a href="https://github.com/Aymane-Khoulali/rentique"><img src="https://raw.githubusercontent.com/Aymane-Khoulali/aymane-khoulali.github.io/main/rentique-clean.webp" alt="Rentique — original project thumbnail" width="100%"></a>
-  <h3><a href="https://github.com/Aymane-Khoulali/rentique">Rentique</a></h3>
-  <sub><b>Software engineering · Java EE, JSP, Hibernate · 2026</b></sub>
-  <p>A fleet and car rental platform. I built the responsive vehicle catalogue and administrative interfaces for categories and equipment, with role and workflow checks.</p>
-  <a href="https://github.com/Aymane-Khoulali/rentique">Repository</a> · <a href="https://github.com/Aymane-Khoulali/rentique/pull/5">My contribution</a>
-</td>
+  <a href="https://github.com/Aymane-Khoulali/chaintrace">Repository</a> · <a href="https://github.com/Aymane-Khoulali/chaintrace/pull/12">My contribution</a></td>
 </tr>
 </table>
 
+**Additional projects**
+
+<a href="https://github.com/Aymane-Khoulali/fraudlens"><img alt="FraudLens · Cloud" src="https://img.shields.io/badge/FraudLens-Cloud-68283F?style=flat&amp;labelColor=351321"></a> &nbsp; <a href="https://github.com/Aymane-Khoulali/claimshield"><img alt="ClaimShield · Security" src="https://img.shields.io/badge/ClaimShield-Security-68283F?style=flat&amp;labelColor=351321"></a> &nbsp; <a href="https://github.com/Aymane-Khoulali/rentique"><img alt="Rentique · Java EE" src="https://img.shields.io/badge/Rentique-Java%20EE-68283F?style=flat&amp;labelColor=351321"></a>
+
 <sub>Project thumbnails designed by Aymane Khoulali.</sub>
 
-## Technical skills
+## Technical Stack
 
-| Area | Technologies and methods |
-| --- | --- |
-| Programming | Python · SQL · Java · PHP · C · JavaScript |
-| AI & machine learning | Supervised and unsupervised learning · ensemble learning · model evaluation · feature engineering · scikit-learn |
-| Applied AI & NLP | OCR · EasyOCR · Tesseract · LLM integration · AI agents · tool calling · semantic embeddings |
-| Data engineering | ETL · data validation · relational and graph modeling · pandas · NumPy · Talend · Power BI |
-| Databases | MySQL · PostgreSQL · MongoDB · Neo4j · Cassandra · Redis · Cypher · CQL |
+<p align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="34" height="34" alt="Python" title="Python"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="34" height="34" alt="SQL" title="SQL"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="34" height="34" alt="Scikit-learn" title="Scikit-learn"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="34" height="34" alt="Pandas" title="Pandas"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neo4j/neo4j-original.svg" width="34" height="34" alt="Neo4j" title="Neo4j"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="34" height="34" alt="MongoDB" title="MongoDB"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="34" height="34" alt="PostgreSQL" title="PostgreSQL"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="34" height="34" alt="Azure" title="Azure">
+</p>
+<p align="center"><sub>Python · SQL · Scikit-learn · Pandas · Neo4j · MongoDB · PostgreSQL · Azure</sub></p>
+<p align="center"><b>Machine Learning · Artificial Intelligence · NLP</b><br>Data Engineering · OCR · LLMs · Graph Databases</p>
+<p align="center"><sub>Additional technologies: Java, PHP, Docker, Git, Cassandra, Redis, Power BI, Talend.</sub></p>
 
 ## Education & languages
 
