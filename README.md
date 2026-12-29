@@ -4,12 +4,13 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ghizlanechahid/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="#selected-work"><b>Selected work</b></a>
+  <a href="https://ghizlane-chahid.github.io/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="./CONTRIBUTIONS.md"><b>Technical contributions</b></a>
 </p>
 
 I'm a fourth-year Computer Engineering student at the International University of Rabat, specializing in Big Data and Artificial Intelligence. My interests include applied AI, machine learning, NLP and data engineering, with a particular focus on building reliable systems from real-world data.
 
-**Seeking a one-month AI/data internship starting June 2027.**
+**Seeking internship opportunities in AI, machine learning and data engineering starting June 2027.**
 
 ## Experience
 
@@ -48,7 +49,7 @@ Three featured collaborative projects in AI, machine learning and data engineeri
 <td width="64%" valign="top"><h3><a href="https://github.com/Aymane-Khoulali/complainsense">ComplainSense</a></h3>
   <sub><b>Applied AI · Python, Gemini API, NLP · 2026</b></sub>
   <p>An AI-assisted complaint classification and routing system. My work covered Gemini agent orchestration, tool calls, evidence-grounded explanations and deterministic routing.</p>
-  <a href="https://github.com/Aymane-Khoulali/complainsense">Repository</a> · <a href="https://github.com/Aymane-Khoulali/complainsense/pull/1">My contribution</a></td>
+  <a href="https://github.com/Aymane-Khoulali/complainsense">Repository</a> · <a href="https://github.com/Aymane-Khoulali/complainsense/pull/2">My contribution</a></td>
 </tr>
 <tr>
 <td width="36%" valign="top"><a href="https://github.com/Aymane-Khoulali/chaintrace"><img src="https://raw.githubusercontent.com/Aymane-Khoulali/aymane-khoulali.github.io/main/chaintrace-cover-clean.webp" alt="ChainTrace — original project thumbnail" width="100%"></a></td>
@@ -63,8 +64,6 @@ Three featured collaborative projects in AI, machine learning and data engineeri
 
 <a href="https://github.com/Aymane-Khoulali/fraudlens"><img alt="FraudLens · Cloud" src="https://img.shields.io/badge/FraudLens-Cloud-68283F?style=flat&amp;labelColor=351321"></a> &nbsp; <a href="https://github.com/Aymane-Khoulali/claimshield"><img alt="ClaimShield · Security" src="https://img.shields.io/badge/ClaimShield-Security-68283F?style=flat&amp;labelColor=351321"></a> &nbsp; <a href="https://github.com/Aymane-Khoulali/rentique"><img alt="Rentique · Java EE" src="https://img.shields.io/badge/Rentique-Java%20EE-68283F?style=flat&amp;labelColor=351321"></a>
 
-<sub>Project thumbnails designed by Aymane Khoulali.</sub>
-
 ## Technical Stack
 
 <p align="center">
@@ -78,4 +77,4 @@ Three featured collaborative projects in AI, machine learning and data engineeri
 
 **International University of Rabat (UIR)** — Computer Engineering, Big Data & AI · 2023–2028
 
-Arabic (native) · French and English (B2, GlobalExam certificates)
+English and French (B2, GlobalExam certificates) · Arabic (native)
