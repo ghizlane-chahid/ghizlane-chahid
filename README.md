@@ -1,5 +1,5 @@
 <picture>
-  <img src="./assets/velvet-orbital-header.svg" width="100%" alt="Ghizlane Chahid | Big Data and Artificial Intelligence | International University of Rabat | Exploring intelligence through the lens of data.">
+  <img src="./assets/velvet-orbital-right.svg" width="100%" alt="Ghizlane Chahid | Big Data and Artificial Intelligence | International University of Rabat | Exploring intelligence through the lens of data.">
 </picture>
 
 <p align="center">
